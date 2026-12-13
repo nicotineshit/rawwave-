@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101115">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="RawWave">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <title>RawWave</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="RawWave">RAW<span>WAVE</span></a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">☾</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">ТВОЯ МУЗЫКА. ТВОИ ПРАВИЛА.</p>
+        <h1>Слушай<br><span>без лишнего.</span></h1>
+        <p class="muted">Оригинальные записи — когда их предоставляет музыкальный источник.</p>
+      </section>
+
+      <section class="search">
+        <form id="searchForm">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Трек, исполнитель или альбом" autocomplete="off">
+          <button type="submit">Найти</button>
+        </form>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><h2 id="listHeading">Популярное</h2><span id="trackCount" class="muted small"></span></div>
+        <div id="message" class="message">Добавь Jamendo Client ID в app.js, чтобы подключить каталог.</div>
+        <div id="trackList" class="track-list"></div>
+      </section>
+    </main>
+
+    <section class="player hidden" id="player">
+      <div class="player-art" id="playerArt">♫</div>
+      <div class="player-meta">
+        <strong id="playerTitle">Название трека</strong>
+        <span id="playerArtist">Исполнитель</span>
+        <div class="progress"><span id="progressFill"></span></div>
+      </div>
+      <button id="playPause" class="play-button" aria-label="Пауза или воспроизведение">▶</button>
+    </section>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-tab="home"><span>⌂</span>Главная</button>
+      <button class="nav-item" data-tab="search"><span>⌕</span>Поиск</button>
+      <button class="nav-item" data-tab="library"><span>♡</span>Медиатека</button>
+      <button class="nav-item" data-tab="settings"><span>⚙</span>Настройки</button>
+    </nav>
+  </div>
+  <audio id="audio" preload="none"></audio>
+  <script src="app.js"></script>
+</body>
+</html>

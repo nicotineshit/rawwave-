@@ -1,0 +1,16 @@
+{
+  "name": "RawWave — музыка без лишнего",
+  "short_name": "RawWave",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101115",
+  "theme_color": "#101115",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
