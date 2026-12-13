@@ -1,6 +1,6 @@
 // Для подключения каталога Jamendo вставь свой Client ID ниже.
 // Получить его можно на https://developer.jamendo.com/
-const JAMENDO_CLIENT_ID = "PASTE_YOUR_JAMENDO_CLIENT_ID_HERE";
+const JAMENDO_CLIENT_ID = "27fa064e";
 
 const root = document.documentElement;
 const themeToggle = document.getElementById("themeToggle");
